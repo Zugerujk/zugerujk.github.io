@@ -1161,6 +1161,41 @@ var page_listing = {
         link: "https://zugerujk.net/blog/blog140",
         var: "5",
     },
+    "141": {
+        displaynum: "#141",
+        title: "Pepsi Vanilla & Cream Review",
+        date: "10/29/26 10:04:?? PM CST",
+        link: "https://zugerujk.net/blog/blog141",
+        var: "5",
+    },
+    "142": {
+        displaynum: "#142",
+        title: "Heal me, wild turkeys",
+        date: "11/2/26 06:24:?? AM CST",
+        link: "https://zugerujk.net/blog/blog142",
+        var: "5",
+    },
+    "143": {
+        displaynum: "#143",
+        title: "Gundam Base Minneapolis Opening",
+        date: "11/2/26 06:46:?? AM CST",
+        link: "https://zugerujk.net/blog/blog143",
+        var: "5",
+    },
+    "144": {
+        displaynum: "#144",
+        title: "Kwik Trip Raspberry Dunker Donut Review",
+        date: "11/17/26 03:41:?? AM CST",
+        link: "https://zugerujk.net/blog/blog144",
+        var: "5",
+    },
+    "145": {
+        displaynum: "#145",
+        title: "Bubly Bellini Bliss Review (🤢)",
+        date: "11/17/26 03:41:?? AM CST",
+        link: "https://zugerujk.net/blog/blog145",
+        var: "5",
+    },
 }
 var included_pages = [];
 var page_sort = "0";
