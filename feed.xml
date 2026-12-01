@@ -13,7 +13,17 @@
             <link>https://zugerujk.net/feed.xml</link>
         </image>
         <atom:link href="https://zugerujk.net/feed.xml" rel="self" type="application/rss+xml" />
-        <lastBuildDate>Sun, 29 Nov 2026 8:38:53 CST</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 1:03:58 CST</lastBuildDate>
+        <item>
+            <title>Zugerujk.net v1.3.13</title>
+            <guid isPermaLink="false">Zugerujk.net%20v1.3.12</guid>
+            <description>Took some time to update gallery003 (of Zug art, with some new ones and some old ones) and gallery005 (of Bertuch photos, with a LOT). Also reworded a bit of the About page to add some clarification. That's it 😌</description>
+            <link>https://zugerujk.net/</link>
+            <author>zugerujk@gmail.com (Zugerujk)</author>
+            <category>Site Update</category>
+            <source url="https://zugerujk.net/feed.xml">Zugerujk.net</source>
+            <pubDate>Tue, 01 Dec 2026 1:03:58 CST</pubDate>
+        </item>
         <item>
             <title>Zugerujk.net v1.3.12</title>
             <guid isPermaLink="false">Zugerujk.net%20v1.3.12</guid>

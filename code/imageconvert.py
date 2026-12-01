@@ -6,10 +6,10 @@ from PIL import Image
 from PIL import ImageOps
 
 # VARIABLES TO CHANGE
-folder_to_open = "C:/Users/Zug/Documents/GitHub/zugerujk.github.io/blog/blog-media/132/" # NEED TO HAVE A FUCKING / AFTER THE BLOG NUMBER!!!!!!!!
-disp_type = "blog"
+folder_to_open = "C:/Users/Zug/Documents/GitHub/zugerujk.github.io/images/Gallery/gallerytemplate/" # NEED TO HAVE A FUCKING / AFTER THE BLOG NUMBER!!!!!!!!
+disp_type = "gallery"
 blog_num = "132"
-gallery_num = "OD01"
+gallery_num = "005"
 
 
 # Variables for work
